@@ -21,18 +21,21 @@ int32_t main()
     {
         int n;
         cin >> n;
-        if (n % 2 == 0)
-            cout << n / 2 << "\n";
+        if (n == 1)
+            cout << 1 << "\n"
+                 << "1 2"
+                 << "\n";
         else
         {
-            cout << " " << n / 2 + 1 << "\n";
-            cout << 1 << " " << 3 << " ";
+            cout << (n + 1) / 2 << "\n";
+            int r = 1, l = 3 * n;
+            for (int i = 1; i <= (n + 1) / 2; i++)
+            {
+                cout << r << " " << l << "\n";
+                r += 3;
+                l -= 3;
+            }
         }
-        for (int i = 1; i <= n; i += 2)
-        {
-            cout << i << " " << i + 4 << " ";
-        }
-        cout << endl;
     }
     return 0;
 }
